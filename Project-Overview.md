@@ -5,7 +5,10 @@ I built a 3-page Power BI dashboard to find out.
 
 The Data Had a Story to Tell:
 🔍 Tutor churn has a "warning zone." Tutors in the 3.0-3.49 rating band leave at 5x the rate of top-rated tutors. A concrete trigger for early intervention.
-🎯 The "lean" cities outperform the "big" cities. Uyo (13 tutors) generates ₦1.11M per tutor. Enugu (20 tutors) generates ₦678K. Headcount ≠ revenue. 🏆 Your best channel is free. Word of Mouth brings in more engaged clients than every paid channel combined.
+
+🎯 The "lean" cities outperform the "big" cities. Uyo (13 tutors) generates ₦1.11M per tutor. Enugu (20 tutors) generates ₦678K. Headcount ≠ revenue.
+
+🏆 Your best channel is free. Word of Mouth brings in more engaged clients than every paid channel combined.
 
 ### Key Metrics at a Glance
 | Metric | Value |
